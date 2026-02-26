@@ -7,7 +7,7 @@
   "host_permissions": ["<all_urls>"],
   "action": {
     "default_title": "Kodiで再生",
-    "default_icon": "hello_extensions.png"
+    "default_icon": "icon.png"
   },
   "options_ui": {
     "page": "options.html",
