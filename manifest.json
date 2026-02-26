@@ -1,10 +1,19 @@
 {
-  "name": "Hello Extensions",
-  "description": "Base Level Extension",
-  "version": "1.0",
   "manifest_version": 3,
+  "name": "Kodi TVer URL Sender",
+  "version": "1.0",
+  "description": "現在のタブのURLをKodiのTVerプラグインに送信します。",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
   "action": {
-    "default_popup": "hello.html",
+    "default_title": "Kodiで再生",
     "default_icon": "hello_extensions.png"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "background": {
+    "service_worker": "background.js"
   }
 }
